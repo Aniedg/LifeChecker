@@ -30,4 +30,3 @@ The app uses Expo SDK 54 (see `package.json`). Open it in a compatible developme
 - `src/store/storage.ts`: local persistence
 - `src/store/data.ts`: questions and insight templates
 
-I am working on a short screen recording for this page. For now, the code and setup steps are above.
